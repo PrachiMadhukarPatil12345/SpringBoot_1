@@ -1,0 +1,29 @@
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans
+                           http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+
+<bean id="paymentService2" class="com.prchi.PaymentService2" autowire="constructor">
+
+<!--     <bean id="paymentService2" class="com.prchi.PaymentService2" autowire="byType"> -->
+ <!--     <bean id="paymentService2" class="com.prchi.PaymentService2" autowire="byName"> --> 
+
+<!--      <constructor-arg ref="debitit_caardPayment2"/> -->
+<!-- <property name="Payment" ref="debitit_caardPayment2"></property> -->
+     </bean>
+    
+    
+    
+    
+    
+    
+    
+<!--      <bean id="payment" class="com.prchi.Credit_cardPayment2"></bean> -->
+     <bean id="credit" class="com.prchi.Credit_cardPayment2" primary="true"></bean>
+      <bean id="debit" class="com.prchi.debitit_caardPayment2"></bean>
+      
+      
+     
+
+</beans>
